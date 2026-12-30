@@ -83,14 +83,14 @@ footer{text-align:center;color:var(--ink-2);font-size:12px;margin-top:22px}
     const quando = min < 2 ? "agora" : min < 60 ? `há ${min} min` : `há ${Math.round(min/60)} h`;
     h += `<div class="vivo ${parado?"parado":""}"><i></i>${parado ? "Atualizado " + quando : "Ao vivo · atualizado " + quando}</div>`;
   }
-  h += `<h1>Resultados <em>ao vivo</em></h1><p class="sub">${esc(C.subtitulo||"")}</p><div class="assina"><img class="av" src="allison.png" alt="Allison"><div><b>Allison · Legatus</b>Operada ao vivo por mim, em conta demo · @legatusgroupfx</div></div></header>`;
+  h += `<h1>Resultados <em>ao vivo</em></h1><p class="sub">${esc(C.subtitulo||"")}</p><div class="assina"><img class="av" src="allison.png" alt="Allison"><div><b>Allison · Legatus</b>@legatusgroupfx</div></div></header>`;
 
   if(!R || !R.inicio){
-    h += `<div class="card vazio">O histórico completo da conta aparece aqui em breve.</div>`;
+    h += `<div class="card vazio">O histórico completo aparece aqui em breve.</div>`;
   } else {
     h += `<div class="card destaque"><div class="rot">Rentabilidade desde o início</div>
       <div class="num ${cls(R.crescimento)}">${fmt(R.crescimento)}</div>
-      <div class="det">desde ${dataBR(R.inicio)} · ${R.dias} dia(s) · depósitos não contam como lucro</div></div>`;
+      <div class="det">desde ${dataBR(R.inicio)} · ${R.dias} dia(s) · conta demo · depósitos não contam como lucro</div></div>`;
     h += `<div class="grade">
       <div class="kpi"><div class="rot">Este mês</div><div class="val ${cls(R.mes_atual)}">${fmt(R.mes_atual)}</div><div class="det">operações fechadas</div></div>
       <div class="kpi"><div class="rot">Pior rebaixamento</div><div class="val">${R.pior_rebaixamento.toLocaleString("pt-BR",{maximumFractionDigits:1})}%</div><div class="det">maior queda temporária</div></div>
@@ -112,7 +112,7 @@ footer{text-align:center;color:var(--ink-2);font-size:12px;margin-top:22px}
   h += `<a class="btn prim" href="https://chat.whatsapp.com/IlZBVR45fd42ztf4DkR9wu" target="_blank" rel="noopener">Grupo no WhatsApp: resumo semanal e dúvidas</a>`;
   h += `<a class="btn sec" href="swing.html">Por que swing trade</a>`;
   h += `</div>`;
-  h += `<p class="aviso">Percentuais calculados sobre as operações fechadas, sem contar depósitos e saques. Resultados passados não garantem resultados futuros. Operar forex envolve alto risco e pode causar perda do capital. Não é recomendação de investimento.</p>`;
+  h += `<p class="aviso">Percentuais da conta demo, calculados sobre as operações fechadas, sem contar depósitos e saques. Resultados passados não garantem resultados futuros. Operar forex envolve alto risco e pode causar perda do capital. Não é recomendação de investimento.</p>`;
   h += `<footer>@legatusgroupfx · Legatus Group</footer>`;
   document.getElementById("app").innerHTML = h;
 
