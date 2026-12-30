@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resultados ao vivo</title>
-<meta name="description" content="Resultados de uma conta real de forex, atualizados automaticamente.">
+<meta name="description" content="Resultados de swing trade no forex, em conta demo, atualizados automaticamente.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -83,10 +83,10 @@ footer{text-align:center;color:var(--ink-2);font-size:12px;margin-top:22px}
     const quando = min < 2 ? "agora" : min < 60 ? `há ${min} min` : `há ${Math.round(min/60)} h`;
     h += `<div class="vivo ${parado?"parado":""}"><i></i>${parado ? "Atualizado " + quando : "Ao vivo · atualizado " + quando}</div>`;
   }
-  h += `<h1>Resultados <em>ao vivo</em></h1><p class="sub">${esc(C.subtitulo||"")}</p><div class="assina"><img class="av" src="allison.png" alt="Allison"><div><b>Allison · Legatus</b>Conta real verificada · @legatusgroupfx</div></div></header>`;
+  h += `<h1>Resultados <em>ao vivo</em></h1><p class="sub">${esc(C.subtitulo||"")}</p><div class="assina"><img class="av" src="allison.png" alt="Allison"><div><b>Allison · Legatus</b>Operada ao vivo por mim, em conta demo · @legatusgroupfx</div></div></header>`;
 
   if(!R || !R.inicio){
-    h += `<div class="card vazio">Os resultados aparecem aqui assim que a conta começar a operar.</div>`;
+    h += `<div class="card vazio">O histórico completo da conta aparece aqui em breve.</div>`;
   } else {
     h += `<div class="card destaque"><div class="rot">Rentabilidade desde o início</div>
       <div class="num ${cls(R.crescimento)}">${fmt(R.crescimento)}</div>
@@ -105,15 +105,8 @@ footer{text-align:center;color:var(--ink-2);font-size:12px;margin-top:22px}
   }
 
   h += `<div class="card zap"><h2>Resumo da semana no WhatsApp</h2>
-    <p class="zap-txt">Todo sábado eu mando no grupo o resumo da conta real: operações da semana, resultado do mês e do ano. Grátis, e só eu posto no grupo, sem bagunça.</p>
+    <p class="zap-txt">Todo sábado eu mando no grupo o resumo da semana: operações da semana, resultado do mês e do ano. Grátis, e só eu posto no grupo, sem bagunça.</p>
     <a class="btn zapbtn" href="https://chat.whatsapp.com/IlZBVR45fd42ztf4DkR9wu" target="_blank" rel="noopener">Receber o resumo no WhatsApp</a></div>`;
-  h += `<div class="card"><h2>Como copiar minhas operações</h2><ol class="passos">
-    <li><b>Abra sua conta na RoboForex</b>, plataforma <b>MT4</b>:<br>a partir de US$ 300, conta <b>ECN</b>; de US$ 100 a US$ 299, conta <b>Pro Cent</b>.</li>
-    <li><b>Faça o depósito</b> (mínimo de US$ 100).</li>
-    <li>Na minha estratégia <b>LegatusGroupFx</b>, clique em Suscribirse e escolha a cópia <b>proporcional</b>.</li>
-  </ol>
-  <div class="taxas"><div><b>30%</b><span>de comissão, só sobre o lucro, cobrada por semana</span></div><div><b>15%</b><span>para quem indicar: da comissão que a pessoa indicada gerar</span></div></div>
-  <p class="nota">Tudo o que eu fizer na minha conta é replicado na sua, no tamanho proporcional ao seu saldo. Ganhos e perdas.</p></div>`;
   h += `<div class="botoes">`;
   if(link(C.myfxbook)) h += `<a class="btn sec" href="${link(C.myfxbook)}" target="_blank" rel="noopener">Ver resultado verificado no Myfxbook</a>`;
   if(link(C.contato)) h += `<a class="btn prim" href="${link(C.contato)}" target="_blank" rel="noopener">${esc(C.textoContato||"Fale comigo")}</a>`;
